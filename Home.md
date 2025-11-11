@@ -1,11 +1,11 @@
-entrega Momento III 
+Entrega Momento III 
 
   
 
 Autor: Samuel Moreno – samuel.morenogomez[@campusucc.edu.co](mailto:leider.cadena@campusucc.edu.co) 
 
   
-
+  
 ## Sistema de Gestión de citas medicas 
 
   
@@ -18,4 +18,4 @@ Segundo Semestre
 
   
 
-Universidad cooperativa de Colombia campus Past
+Universidad cooperativa de Colombia campus Pasto
